@@ -21,3 +21,122 @@ body {
     background-color: yellow;
     color:violet;
 }
+
+/*
+    1.Basicos
+
+    Selector universal👉Selecciona todos los elementos del html.Se utiliza un * y generalmente se usa para hacer un reset de los estilos de default.
+
+    Selector de Elemento👉Selecciona un tipo de elemento en HTML simplemente con su nombre 
+
+*/
+
+* {
+  /*  border: 2px solid red; */
+}
+
+h1 {
+    color:blue;
+}
+
+li {
+    color:green;
+}
+
+/*
+
+    2.Selectores de Clase y ID
+
+    Selecciona los elementos de html que tienen definida una clase o una id en sus atributos
+    
+
+    Clase👉  se usa la notacion de punto: .nombre-clase 
+    Id 👉 se usa la notacion de numeral: #nombre-id
+
+*/
+
+.Midoriya-y-All-Might{
+    background-color: lightcoral;
+}
+
+#DEKU {
+   color: lightblue;
+   font-size: 48px;
+}
+
+.Dialogo {
+    color: darkblue;
+    font-family: fantasy;
+}
+
+#estoy-aqui {
+    background-color: lightgreen;
+}
+
+/*
+
+
+   Selectores Combinados 
+   
+
+
+*/
+   
+section h2 {
+    color: red;
+}
+
+body .galeria{
+    background-color: blue;
+}
+
+.galeria .personaje {
+   background-color: lightblue;
+}
+
+/*
+
+
+  Hijos directos. Selecciona los elementos que son hijos directos de un elemento padre.
+
+  selector> selector-hijo {
+    ...
+  }
+
+*/
+
+.Personajes> li {
+    border: 1px dashed blue;
+    text-align: center;
+}
+
+/*
+
+    Elemento adyacente. Selecciona el primer elemento
+    inmediato despues de otro elemento.Es decir que este inmediatamente despues de otro elemento Es decir su hermano
+
+    elemento + elementoadyacente {
+    ...
+}
+*/
+
+.primero + li {
+   font-size: 2rem;
+   color:blue
+}
+
+/*
+
+  -Hermanos General. Selecciona todos los hermanos de un elemento.
+
+     elemento ~ elementohermano <{
+      ....
+
+}
+*/
+
+.primero ~ li {
+   font-family: monospace;
+   text-decoration: line-through;
+
+}
