@@ -1,0 +1,62 @@
+body {
+    background-color: darkcyan;
+}
+
+
+/*
+
+    Cascada y Espercificidad 
+
+    Estos dos conceptos se refieren a como el navegador decide aplicar los estilos de CSS.
+
+    Cascada👉Orden de las reglas de CSS
+    Especificidad👉Valor de las reglas de CSS
+
+    1. Cascada 
+
+    CSS Case Style Sheet-Hoja de estilos en Cascada
+
+    Si un selector se repite a lo largo del codigo va a aplicar la ultima regla escrita.
+
+
+*/
+
+#title {
+    color: darkred;
+}
+
+
+.title {
+    color: darkblue;
+}
+
+h1 {
+   color :darkkhaki !important;
+
+}
+
+h1 {
+    color: darkred;
+}
+
+/*
+    2. Especificidad
+
+    El valor de importancia de los selectores. Se aplicaran del menos importante al mas importante.
+
+    Selectores de elemento👉 1
+    Selectores de clase👉 10
+    Selectores de ID👉 100
+    Estilos en linea👉 1000
+    !important 👉 vale todo!
+
+*/
+
+.title {
+    color :darkkhaki;
+}
+
+#title {
+    color: darkkhaki;
+}
+
